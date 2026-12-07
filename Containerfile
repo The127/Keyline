@@ -19,7 +19,7 @@ COPY . .
 RUN go build -o /bin/api ./cmd/api
 
 # ---- Runtime stage ----
-FROM alpine:3.24.4 AS runtime
+FROM alpine:3.25.0 AS runtime
 
 WORKDIR /app
 
